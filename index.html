@@ -1,0 +1,38 @@
+ <!DOCTYPE html><html>
+   <head>
+     <title>Notepad</title>
+     <meta charset="UTF-8">
+   <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+   </head>
+<body>
+  <div class="n">
+  <h1>NOTE APP</h1>
+  </div>
+  <hr>
+  <div class="a">
+  <input class="input" type="text"placeholder="enter anything"id="input">
+  <button onclick="save()">Note</button>
+  </div>
+  <br>
+  <hr>
+  <div class="date-time">
+    <p>Time : </p>
+    <p id="time"></p>
+    <p>|</p>
+    <p> Date:</p>
+    <p id="date"></p>
+  </div>
+<hr>
+  <div class="b">
+  <input class="input2" type="text"placeholder="Search Anything"id="search"oninput="filter()">
+  </div>
+  <div class="total">
+    <p>Totals: <span id="total"></span></p>
+  </div>
+  <hr>
+  <div class="card1" id="id"></div>
+</body>
+<script src="main.js">
+</script>
+<!doctype html></html>
